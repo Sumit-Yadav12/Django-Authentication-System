@@ -88,3 +88,14 @@ Open **http://127.0.0.1:8000/** in your browser.
 ---
 
 This project was built for learning and practicing Django web development.
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Signup Page
+![Signup Page](screenshots/signup.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
